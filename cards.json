@@ -1478,5 +1478,40 @@
     "rarity": "R",
     "group": "normal",
     "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-78_R_b.webp"
+  },
+  {
+    "id": "E2-01",
+    "number": "E2-01_PR",
+    "rarity": "PR",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-01_PR_b.webp"
+  },
+  {
+    "id": "E2-02",
+    "number": "E2-02_PR",
+    "rarity": "PR",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-02_PR_b.webp"
+  },
+  {
+    "id": "E2-03",
+    "number": "E2-03_PR",
+    "rarity": "PR",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-03_PR_b.webp"
+  },
+  {
+    "id": "E2-19",
+    "number": "E2-19_PR",
+    "rarity": "PR",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-19_PR_b.webp"
+  },
+  {
+    "id": "E2-20",
+    "number": "E2-20_PR",
+    "rarity": "PR",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-20_PR_b.webp"
   }
 ]
