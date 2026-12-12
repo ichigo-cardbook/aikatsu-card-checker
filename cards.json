@@ -1513,5 +1513,47 @@
     "rarity": "PR",
     "group": "normal",
     "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-20_PR_b.webp"
+  },
+  {
+    "id": "E2-18",
+    "number": "E2-18_ER",
+    "rarity": "ER",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-18_ER_b.webp"
+  },
+  {
+    "id": "E2-40",
+    "number": "E2-40_ER",
+    "rarity": "ER",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-40_ER_b.webp"
+  },
+  {
+    "id": "E2-41",
+    "number": "E2-41_ER",
+    "rarity": "ER",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-41_ER_b.webp"
+  },
+  {
+    "id": "E2-64",
+    "number": "E2-64_ER",
+    "rarity": "ER",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-64_ER_b.webp"
+  },
+  {
+    "id": "E2-65",
+    "number": "E2-65_ER",
+    "rarity": "ER",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-65_ER_b.webp"
+  },
+  {
+    "id": "E2-85",
+    "number": "E2-85_ER",
+    "rarity": "ER",
+    "group": "normal",
+    "image": "https://dcd.aikatsu.com/images/cardlist/card/E2-85_ER_b.webp"
   }
 ]
